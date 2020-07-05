@@ -2,18 +2,18 @@
 ### Generators
 | Generator | Output |
 | --- | --- |
-| Wooden Crank | ?/t |
+| Wooden Crank | ? MU/t |
 
 ### Transfers
 | Transfer | Max | Loss |
 | --- | --- | --- |
-| Wooden Axle | 5.0/t | 0.0/t |
-| Wooden Gearbox | N/A | 0.0/t |
+| Wooden Axle | 5.0 MU/t | 0.0 MU/t |
+| Wooden Gearbox | 20.0 MU/t | 0.05 MU/t |
 
 ### Machines
 | Machine | Consumption |
 | --- | --- |
-| Mechanical Grindstone | 1.0/t |
-| Mechanical Mixing Basin | 1.0/t |
-| Mechanical Pump | 0.25/t |
-| Wooden Conveyor Belt Driver | 0.005/belt/t |
+| Mechanical Grindstone | 1.0 MU/t |
+| Mechanical Mixing Basin | 1.0 MU/t |
+| Mechanical Pump | 0.25 MU/t |
+| Wooden Conveyor Belt Driver | 0.005 MU/belt/t |
